@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Board</title>
+  <script src="board.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Task Board</h1>
+    <label>Search <input type="search" id="search" placeholder="Title or description"></label>
+    <label>Status
+      <select id="filter">
+        <option value="">All statuses</option>
+        <option>Planned</option>
+        <option>In progress</option>
+        <option>Done</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <article>
+      <h2>Read a book</h2>
+      <p>Read the first chapter.</p>
+      Status: <span>Planned</span>
+      <button>Edit</button>
+    </article>
+    <article>
+      <h2>Do homework</h2>
+      <p>Finish the JavaScript exercises.</p>
+      Status: <span>In progress</span>
+      <button>Edit</button>
+    </article>
+    <article>
+      <h2>Buy groceries</h2>
+      <p>Get milk and bread.</p>
+      Status: <span>Done</span>
+      <button>Edit</button>
+    </article>
+  </main>
+
+  <dialog aria-labelledby="heading">
+    <form novalidate>
+      <h2 id="heading">Edit task</h2>
+      <p><label>Title <input id="title" required maxlength="120" autofocus></label></p>
+      <p><label>Description <textarea id="description" rows="4"></textarea></label></p>
+      <p>
+        <label>Status
+          <select id="status">
+            <option>Planned</option>
+            <option>In progress</option>
+            <option>Done</option>
+          </select>
+        </label>
+      </p>
+      <button type="submit">Save</button>
+      <button type="button" id="cancel">Cancel</button>
+    </form>
+  </dialog>
+</body>
+</html>
+
